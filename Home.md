@@ -15,3 +15,6 @@ git checkout master (Revient sur la branche master)<br/>
 git pull (Met à jour la branche master)<br/>
 git merge gab (Ajoute nos changements locaux)<br/>
 git push (Envoie les modifications)<br/>
+
+Pour un tuto pas mal pour lister les wifis : <br/>
+http://www.tutorialspoint.com/android/android_wi_fi.htm <br/>
